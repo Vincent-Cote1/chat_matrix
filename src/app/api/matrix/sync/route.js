@@ -5,6 +5,7 @@ import { getServerSession } from "@/lib/auth";
 import { getMatrixConnection } from "@/app/_data/accessToken";
 import { recevoirMessages } from "@/app/matrix/matrix.service";
 import { getUserById } from "@/app/_data/users";
+export const dynamic = "force-dynamic";
 
 export async function GET(request) { // fonction pour gérer la réception des messages depuis l'API Matrix
   try {

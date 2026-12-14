@@ -1,5 +1,6 @@
 import Auth from "../_components/Auth";
 import { getUsersCount } from "../_data/users";
+export const dynamic = "force-dynamic";
 
 export default async function Home() {
   const usersCount = await getUsersCount();
